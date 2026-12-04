@@ -87,6 +87,10 @@
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
 
+.markdown-content .cover-spread {
+    width: 100%;
+}
+
 .markdown-content a {
     color: #000000;
     text-decoration: underline;
