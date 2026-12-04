@@ -2,7 +2,7 @@
 
 ‘디자인: 기본을 다시 세우는 디자인 이야기’를 작업했습니다. 올해 마지막 작업입니다. 입사 직후 받은 원고였으나, 우선순위에서 밀리고 밀리다 12월에 출간하게 되었습니다.
 
-[![날개와 책등까지 펼친 ‘디자인: 기본을 다시 세우는 디자인 이야기’ 표지 대지](/edit-space/notes/design-basics-review/images/cover-spread.webp)](/edit-space/notes/design-basics-review/images/cover-spread.webp)
+<a href="/edit-space/notes/design-basics-review/images/cover-spread.webp"><img class="cover-spread" width="2000" height="814" src="/edit-space/notes/design-basics-review/images/cover-spread.webp" alt="날개와 책등까지 펼친 ‘디자인: 기본을 다시 세우는 디자인 이야기’ 표지 대지"></a>
 
 <div class="section-header"><span class="section-number">1</span></div>
 
