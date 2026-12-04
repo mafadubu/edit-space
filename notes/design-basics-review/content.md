@@ -16,7 +16,7 @@
 
 ‘좋은 디자인은 어디에서 오는가’라는 부제로는 클로드로 광고 영상도 만들었습니다. 픽셀 아트 형식으로 꽤 매력 있게 뽑혔어요. 제가 준 프롬프트라고는 ‘이런 형식으로 만들고 싶다’ 하나뿐이었는데, 바로 구성부터 디자인까지 거의 손댈 거 없이 초안을 만들어 줍니다. 이제는 정말 별 프롬프트 없이도 이렇게 쉽게 영상을 뽑을 수 있는 세상입니다.
 
-![‘좋은 디자인은 무엇일까요?’라는 질문과 픽셀 아트 캐릭터가 등장하는 광고 영상의 한 장면](/edit-space/notes/design-basics-review/images/pixel-art.webp)
+<video class="review-video" controls playsinline preload="none" width="400" height="711" aria-label="좋은 디자인은 어디에서 오는가 — 픽셀 아트 광고 영상" poster="/edit-space/notes/design-basics-review/images/pixel-art.webp" src="/edit-space/notes/design-basics-review/good-design.mp4"><a href="/edit-space/notes/design-basics-review/good-design.mp4">픽셀 아트 광고 영상 보기</a></video>
 
 <div class="section-header"><span class="section-number">3</span></div>
 
